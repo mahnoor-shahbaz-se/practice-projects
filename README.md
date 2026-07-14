@@ -1,7 +1,7 @@
 # 🧩 Java Practice Projects
 
 Small coding exercises and daily/weekly reps — not flagship portfolio work.
-My main projects live in their own dedicated repos (see [profile README](https://github.com/mahnoor-shahbaz-se/mahnoor-shahbaz-se)); this repo is where I keep fundamentals practice as I work through my learning roadmap.
+My main projects live in their own dedicated repos; this repo is where I keep fundamentals java practice as I work through my learning roadmap.
 
 ---
 
